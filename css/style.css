@@ -648,6 +648,20 @@ textarea {
   margin-bottom: 12px;
 }
 
+.contact-line a {
+  color: #c4cedd;
+  text-decoration: underline;
+  text-decoration-color: rgba(105, 185, 255, .55);
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+.contact-line a:hover,
+.contact-line a:focus-visible {
+  color: var(--blue-soft);
+  text-decoration-color: var(--blue-soft);
+}
+
 .contact-line i {
   color: var(--blue-soft);
   width: 16px;
